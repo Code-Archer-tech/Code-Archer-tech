@@ -8,7 +8,7 @@
 
 ###
 
-<h1 align="center">Hi 👋, I'm Anup Yadav</h1>
+<h1 align="center">Hi 👋, I'm Niteshwar Yadav</h1>
 <h3 align="center">A Passionate Software Developer & Tech Enthusiast</h3>
 
 ---
